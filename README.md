@@ -3,7 +3,7 @@
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Node 22+](https://img.shields.io/badge/node-22%2B-brightgreen.svg)
 ![Deterministic](https://img.shields.io/badge/output-deterministic-orange.svg)
-![Entry: 998 chars](https://img.shields.io/badge/entry-998%2F1000%20chars-purple.svg)
+![Entry: 998 chars](https://img.shields.io/badge/entry-996%2F1000%20chars-purple.svg)
 
 A make.fun entry for **Lock the Character, Lock the Look**: one reusable
 AI video formula that keeps an original animated character (Pip, a fox

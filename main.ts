@@ -16,7 +16,7 @@ interface Stage {
 }
 
 const HEADER =
-  "LOCK THE LOOK: Pip, original fox cub—round face, amber fur, cream " +
+  "LOCK THE LOOK: Pip, original fox cub—round face, amber fur/hair, cream " +
   "muzzle, ear notch, teal hoodie, mustard scarf, 3-head proportions.";
 
 const STAGES: Stage[] = [
@@ -35,7 +35,7 @@ const STAGES: Stage[] = [
     covers: ["character", "action", "camera", "lighting", "style", "negative prompt"],
     text:
       '2 SHOT: "[REF + anchors], [action/expression], ' +
-      "[shot size/camera move], [location], [lighting], flat 2D " +
+      "[shot size/camera move], [location], [lighting], 2D " +
       'storybook; negative: extra limbs, outfit/colour change, text, watermark."',
   },
   {
@@ -52,9 +52,9 @@ const STAGES: Stage[] = [
     needs: ["shot"],
     covers: ["voice profile", "dialogue timing", "lip-sync", "ambience", "music", "SFX"],
     text:
-      "4 SOUND: one voice profile (young, bright, 150wpm), record all " +
+      "4 SOUND: one voice profile (young, warm, bright, 150wpm), record all " +
       "lines in one session; ≤2.5s dialogue/shot, lip-sync visemes, " +
-      "ambience bed, music -18dB under speech, SFX only on visible action.",
+      "ambience bed, music -18dB under speech, SFX only on action.",
   },
   {
     id: "finish",
